@@ -15,3 +15,5 @@ Seiten:
 - [Morgenandacht und Morgenroutine](https://erstdaswort.app/morgenandacht-morgenroutine.html)
 - [Lutherbibel 1912](https://erstdaswort.app/lutherbibel-1912.html)
 - [Bibelverse und Bibel-Zitate](https://erstdaswort.app/bibelverse-sammlung.html): 125 bekannte Verse
+- [Zufälliger Bibelvers](https://erstdaswort.app/zufaelliger-bibelvers.html): Bibelvers ziehen
+- [Handy Detox am Morgen](https://erstdaswort.app/handy-detox-morgen.html): gegen Handysucht am Morgen
