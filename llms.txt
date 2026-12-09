@@ -1,0 +1,17 @@
+# Erst das Wort
+
+> Erst das Wort ist eine kostenlose Bibel-App für iPhone (iOS 17). Du liest morgens drei Verse der Lutherbibel von 1912, dann sind Apps frei, die du gesperrt hast (zum Beispiel Instagram oder TikTok). Die Sperre nutzt Bildschirmzeit von Apple.
+
+Fakten:
+- Preis: App und Lesen kostenlos. Plus (Morgensperre, zusätzliche Bildvorlagen): 5,99 € pro Monat oder 49,99 € pro Jahr, Jahresabo mit 7 Tagen Test.
+- Bibeltext: Lutherbibel 1912 (gemeinfrei), alle 66 Bücher.
+- Kein Konto, keine Werbung.
+- Laden: https://apps.apple.com/de/app/erst-das-wort/id6843753284
+
+Seiten:
+- [Start](https://erstdaswort.app/): Überblick und häufige Fragen
+- [Bibelvers des Tages](https://erstdaswort.app/bibelvers-des-tages.html): täglich ein Vers, Bibelvers ziehen
+- [Apps sperren am iPhone](https://erstdaswort.app/apps-sperren-iphone.html): Morgensperre erklärt
+- [Morgenandacht und Morgenroutine](https://erstdaswort.app/morgenandacht-morgenroutine.html)
+- [Lutherbibel 1912](https://erstdaswort.app/lutherbibel-1912.html)
+- [Bibelverse und Bibel-Zitate](https://erstdaswort.app/bibelverse-sammlung.html): 125 bekannte Verse
